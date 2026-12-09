@@ -18,7 +18,7 @@
 <nav>
     <a href="#home">Home</a>
     <a href="#about">About</a>
-    <a href="#locations">Locations</a>
+    <a href="locations.html">Locations</a>
     <a href="#student-info">Student Information</a>
     <a href="#contact">Contact</a>
 </nav>
@@ -70,132 +70,6 @@
         easier, faster and more convenient.
     </p>
 </section>
-<!-- CAMPUS LOCATIONS -->
-<section id="locations">
-    <h2>Explore Campus Locations</h2>
-    <p>
-        Select a location to view information
-        and directions.
-    </p>
-    <!-- LIBRARY -->
-   <div class="location-card">
-
-    <a href="images/library.jpg.jpeg" target="_blank">
-        <img src="images/library.jpg.jpeg"
-             alt="Lead City University Library">
-    </a>
-
-    <h3>University Library</h3>
-
-    <p>
-        Access books, journals, research materials
-        and a quiet space for studying.
-    </p>
-
-    <button onclick="showDirections('library')">
-        Get Directions
-    </button>
-
-    <p id="libraryDirections" hidden>
-        Follow the campus signs to the university library.
-    </p>
-
-</div> 
-    <!-- LECTURE HALLS -->
-<div class="location-card">
-
-    <a href="images/lecture-halls.jpg.jpeg" target="_blank">
-        <img src="images/lecture-halls.jpg.jpeg"
-             alt="Lead City University Lecture Halls">
-    </a>
-
-    <h3>Lecture Halls</h3>
-
-    <p>
-        Find lecture halls and classrooms where
-        students attend lectures and academic activities.
-    </p>
-
-    <button onclick="showDirections('lecture')">
-        Get Directions
-    </button>
-
-    <p id="lectureDirections" hidden>
-        Follow the campus signs to the lecture halls.
-    </p>
-
-</div>
-    </div>
-    <!-- CAFETERIA -->
-<div class="location-card">
-
-    <a href="images/cafeteria.jpg.jpeg" target="_blank">
-        <img src="images/cafeteria.jpg.jpeg"
-             alt="Lead City University Cafeteria">
-    </a>
-
-    <h3>University Cafeteria</h3>
-
-    <p>
-        A place where students can enjoy meals,
-        refreshments and relax between lectures.
-    </p>
-
-    <button onclick="showDirections('cafeteria')">
-        Get Directions
-    </button>
-
-    <p id="cafeteriaDirections" hidden>
-        Follow the campus signs to the university cafeteria.
-    </p>
-
-</div>
-<!-- ADMINISTRATIVE BUILDING -->
-<div class="location-card">
-    <a href="images/Admin.jpg.jpeg" target="_blank">
-        <img src="images/Admin.jpg.jpeg"
-             alt="Lead City University Administrative Building">
-    </a>
-
-    <h3>Administrative Building</h3>
-
-    <p>
-        Find administrative offices for university information,
-        enquiries and student services.
-    </p>
-
-    <button onclick="showDirections('admin')">
-        Get Directions
-    </button>
-
-    <p id="adminDirections" hidden>
-        Follow the campus signs to the Administrative Building.
-    </p>
-</div>
-    <!-- ICT CENTRE -->
-<div class="location-card">
-
-    <a href="images/ict.jpg.jpeg" target="_blank">
-        <img src="images/ict.jpg.jpeg"
-             alt="Lead City University ICT Centre">
-    </a>
-
-    <h3>ICT Centre</h3>
-
-    <p>
-        A centre for computer studies, internet access
-        and other technology-related activities.
-    </p>
-
-    <button onclick="showDirections('ict')">
-        Get Directions
-    </button>
-
-    <p id="ictDirections" hidden>
-        Follow the campus signs to the ICT Centre.
-    </p>
-
-</div>
     <h3>Departments and Faculties</h3>
 
     <p>
@@ -272,28 +146,6 @@
         or department.
     </p>
 </div>
-    <!-- ADMINISTRATIVE BUILDING -->
-<div class="location-card">
-    <a href="images/admin.jpg.jpeg" target="_blank">
-        <img src="images/admin.jpg.jpeg"
-             alt="Lead City University Administrative Building">
-    </a>
-
-    <h3>Administrative Building</h3>
-
-    <p>
-        Locate the administrative offices for university
-        information, enquiries and student services.
-    </p>
-
-    <button onclick="showDirections('admin')">
-        Get Directions
-    </button>
-
-    <p id="adminDirections" hidden>
-        Follow the campus signs to the Administrative Building.
-    </p>
-</div>
 </section>
 <!-- CAMPUS MAP SECTION -->
 <section id="campus-map">
@@ -351,7 +203,7 @@
     </ul>
 </section>
 <!-- CONTACT SECTION -->
-<section class="contact-us">
+<section class="contact-us" id="contact"></section>
     <h2>Contact Us</h2>
     <p>Have questions about CampusGuide?</p>
 
